@@ -105,6 +105,15 @@ ECGR-4116-Midterm/
 └── Dataset_png/
 ```
 
+## Repository Notes
+
+Some trained model files were too large for standard GitHub upload limits and were not included in this repository:
+
+- `model_a_finetuned_best.keras`
+- `model_b_finetuned_best.keras`
+
+The baseline model files, notebook, outputs, and other project artifacts are included so that the workflow and results can still be reviewed and reproduced.
+
 ## Environment / Requirements
 
 This project was developed in **Google Colab** using Python and TensorFlow.
